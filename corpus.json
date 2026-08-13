@@ -1,0 +1,12 @@
+{
+  "path": "mali/national/caselaw",
+  "name": "Mali: case law",
+  "language": "fr",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "ml/national/caselaw",
+  "coverage": "1,369 decisions of the courts of Mali (Cour constitutionnelle, Cour suprême, Cour d'appel de Bamako, Bamako first-instance courts) and of the CCJA and ECOWAS Court in Malian cases, one file and one commit each, dated the day of decision",
+  "licence": "ODbL-1.0 (contains information from Juricaf, AHJUCAF)",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
