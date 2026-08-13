@@ -1,0 +1,12 @@
+This repository is a database made available under the Open Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/ . Any rights in the individual contents are licensed under the Database Contents License where Lexifina holds them; Lexifina's own arrangement (layout, file headers, commit records, indexes and tools) is otherwise dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/ .
+
+Court decisions are official judicial texts; official texts of a legislative, administrative or judicial nature are excluded from copyright protection in the OAPI member states, Mali included (Bangui Agreement, Annex VII, article 6).
+
+Sources and their terms:
+
+- Juricaf (https://juricaf.org), the database of the AHJUCAF (Association des Hautes Juridictions de Cassation des pays ayant en partage l'usage du Français): "Les données de JURICAF sont en accès libre. Sauf pour les décisions des juridictions françaises, ces données sont protégées par le Code de la propriété intellectuelle et diffusées sous la licence ODbL 1.0" (https://juricaf.org/static/mentionslegales). Decisions of the Malian courts and of the CCJA taken from Juricaf are reused under ODbL 1.0, with attribution to Juricaf / AHJUCAF; this repository, as a database derived from it, is shared under the same licence.
+- Cour suprême du Mali (https://coursupreme.ml): arrêts and Recueils de jurisprudence published by the Court on its site, free of charge. No licence is stated; reproduced as official judicial texts.
+- OHADA CCJA Court Decisions Corpus, Maathis-com (https://huggingface.co/datasets/Maathis-com/ohada-ccja-corpus), licensed CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: Maathis-com. Changes: decision text only; summaries, headnotes and commentary removed; one file per decision.
+- Community Court of Justice, ECOWAS (https://courtecowas.org): judgments published by the Court free of charge. The Court states no licence for them.
+
+Court decisions are reproduced unchanged, as public court records, with the source named in each file and commit (`Source:`), for free, non-commercial public access. Protected matters are left out (see README).
