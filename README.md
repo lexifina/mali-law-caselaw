@@ -1,4 +1,4 @@
-# Mali : jurisprudence (privé)
+# Mali : jurisprudence
 
 Décisions de justice relatives au Mali, une par fichier, un commit par décision daté à midi (Africa/Bamako) du jour de
 la décision (trailer `Decided`).
